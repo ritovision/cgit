@@ -904,3 +904,37 @@ div#cgit table.ssdiff td.space {
 div#cgit table.ssdiff td.space div {
 	min-height: 3em;
 }
+
+@media (max-width: 768px) {
+	div#cgit table.tabs {
+		display: block;
+		width: 100%;
+		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	div#cgit table.tabs tr {
+		display: table;
+		width: max-content;
+	}
+
+	div#cgit table.tabs td {
+		white-space: nowrap;
+	}
+
+	div#cgit table.tabs td:not(.form) a {
+		display: inline-block;
+		padding-bottom: 8px;
+	}
+
+	div#cgit table.tabs td.form {
+		text-align: left;
+	}
+
+	div#cgit table.tabs td.form form {
+		display: inline-flex;
+		align-items: center;
+		white-space: nowrap;
+		margin-bottom: 6px;
+	}
+}
