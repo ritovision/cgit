@@ -928,6 +928,10 @@ div#cgit table.ssdiff td.space div {
 		padding-left: 0;
 	}
 
+	div#cgit table#header td.main a:nth-of-type(2) {
+		overflow-wrap: anywhere;
+	}
+
 	div#cgit table#header td.form {
 		grid-column: 2;
 		grid-row: 2;
