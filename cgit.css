@@ -117,6 +117,13 @@ div#cgit div.content {
 	margin: 0px;
 	padding: 2em;
 	border-bottom: solid 3px #ccc;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+}
+
+div#cgit pre {
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
 }
 
 
